@@ -1,7 +1,7 @@
-- [ ] **Notebook file** in any of the following formats:
-  -.qmd (jupyter kernel or knitr engine)
-  -.ipynb (jupyter kernel)
-  -.Rmd (jupyter kernel or knitr engine)
+- [ ] **Notebook file** in any of the following formats:  
+  - .qmd (jupyter kernel or knitr engine) 
+  - .ipynb (jupyter kernel) 
+  - .Rmd (jupyter kernel or knitr engine) 
 - [ ] **README.md** which should contain:
   - Title
   - Abstract
