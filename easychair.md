@@ -2,13 +2,13 @@
 
 ## In a hurry?
 
-The EasyChair submission process is similar for all submission types, but there are some **required fields** that are specific for notebooks. If you're already familiar with EasyChair, you can skip ahead to [Section 3.4](https://github.com/USRSE/usrse23/wiki/notebooks-submissions-easychair-guide#34-other-information-and-files-section) where these notebook-specific fields are described.
+The EasyChair submission process is similar for all submission types, but there are some **required fields** that are specific for notebooks. If you're already familiar with EasyChair, you can skip ahead to where these notebook-specific fields are described.
 
 ## Step-by-step guide
 
 ### 1. Log in or register into EasyChair
 
-Follow the EasyChair link for USRSE23 at <https://easychair.org/my/conference?conf=usrsecon2023>. If you don't have an EasyChair account already, you'll be prompted to create one.
+Follow the EasyChair link for USRSE24 at <https://easychair.org/my/conference?conf=usrsecon2024>. If you don't have an EasyChair account already, you'll be prompted to create one.
 
 ![image](https://user-images.githubusercontent.com/48035537/230630089-b293b2e4-dfba-4c66-8db0-3bba900e1343.png)
 
@@ -50,7 +50,6 @@ Provide at least three keywords as specified in the form.
 - [ ] **Repository URL**: URL to a public online Git repository containing the submission material. **IMPORTANT** Make sure that the repository fulfills all the submission criteria using the [repository checklist](https://github.com/USRSE/usrse23/wiki/notebooks-submissions-repository-checklist)
 - [ ] **Git ref**
 - [x] ~**Papers/Abstracts**~: This field is an EasyChair default that cannot be removed. **It should be ignored for notebooks submissions**
-- [ ] **Citation file**: Use this field to upload a ZIP archive containing the `CITATION.cff` file. See <https://citation-file-format.github.io> for more information and a tool to create a `CITATION.cff` file online
 
 ### 4. Submit
 
@@ -58,5 +57,5 @@ Once all the required information has been filled in, the submission is ready. C
 
 ## Troubleshooting and FAQ
 
-If you experience any issues during the submission process, or have any questions, refer to the [Troubleshooting and FAQs](https://github.com/USRSE/usrse23/wiki/notebooks-submissions-troubleshooting-faqs) page.
+If you experience any issues during the submission process, or have any questions, refer to the Troubleshooting and FAQ pages in the [docs](https://github.com/USRSE/notebooks-submissions/tree/main/docs).
 
