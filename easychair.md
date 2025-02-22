@@ -8,7 +8,7 @@ The EasyChair submission process is similar for all submission types, but there 
 
 ### 1. Log in or register into EasyChair
 
-Follow the EasyChair link for USRSE24 at <https://easychair.org/my/conference?conf=usrsecon2024>. If you don't have an EasyChair account already, you'll be prompted to create one.
+Follow the EasyChair link for USRSE'25 at <https://easychair.org/my/conference?conf=usrse25>. If you don't have an EasyChair account already, you'll be prompted to create one.
 
 ![image](https://user-images.githubusercontent.com/48035537/230630089-b293b2e4-dfba-4c66-8db0-3bba900e1343.png)
 
