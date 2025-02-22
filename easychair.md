@@ -14,11 +14,11 @@ Follow the EasyChair link for USRSE'25 at <https://easychair.org/my/conference?c
 
 ### 2. Create a new submission
 
-![image](https://user-images.githubusercontent.com/48035537/230630490-55073d8b-e36d-412b-8b93-22cbc891a477.png)
+<img width="328" alt="Screenshot 2025-02-22 at 12 21 10 PM" src="https://github.com/user-attachments/assets/d5e5eeda-0b93-4048-ab22-3ac514e9f9f0" />
 
-On the "Select a Track" menu, choose "Notebooks (abstracts with GitHub URL)", then "Continue"
+On the "Select a Track" menu, choose "Notebook", then "Continue"
 
-![image](https://user-images.githubusercontent.com/48035537/230630830-4b95f822-9f32-494d-9f49-de725c2eec8a.png)
+<img width="569" alt="Screenshot 2025-02-22 at 12 21 52 PM" src="https://github.com/user-attachments/assets/b84348f3-2ab7-4780-8302-7d3c2d99bc21" />
 
 ### 3. Fill in New Submission form
 
